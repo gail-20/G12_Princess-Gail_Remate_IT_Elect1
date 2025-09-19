@@ -58,7 +58,7 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   userMessage: {
-    color: 'blue',
+    color: 'gray',
     textAlign: 'right',
     marginBottom: 10,
   },
@@ -75,7 +75,7 @@ const styles = StyleSheet.create({
   input: {
     flex: 1,
     height: 80,
-    borderColor: 'gray',
+    borderColor: 'blue',
     borderWidth: 1,
     padding: 10,
     marginRight: 10,
